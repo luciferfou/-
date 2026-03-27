@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="数列差分/数列差分.vcxproj" Id="e87e95ef-b9c7-48df-93dd-4c3d50f357cb" />
+</Solution>

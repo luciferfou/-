@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="八皇后/八皇后.vcxproj" Id="3af422df-a296-41d1-8f17-563cd6043864" />
+</Solution>

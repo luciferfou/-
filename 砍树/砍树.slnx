@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="砍树/砍树.vcxproj" Id="d0df1d7b-2771-45e9-8cd2-b67dd1ef9e6f" />
+</Solution>

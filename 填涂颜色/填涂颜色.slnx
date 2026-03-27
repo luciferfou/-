@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="填涂颜色/填涂颜色.vcxproj" Id="d6823e12-af82-4b3d-a6ab-703975667693" />
+</Solution>

@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="小苯的区间和疑惑/小苯的区间和疑惑.vcxproj" />
+</Solution>

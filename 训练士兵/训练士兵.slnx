@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="训练士兵/训练士兵.vcxproj" Id="f0f6b96d-5666-4826-83e0-c2561056b7bb" />
+</Solution>

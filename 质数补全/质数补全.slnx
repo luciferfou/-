@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="质数补全/质数补全.vcxproj" Id="d862dbbf-30e6-4bad-ba60-0a11337ed235" />
+</Solution>

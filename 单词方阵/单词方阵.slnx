@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="单词方阵/单词方阵.vcxproj" Id="d30dfe65-173a-458e-9895-236d65c8af8e" />
+</Solution>
